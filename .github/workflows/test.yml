@@ -1,0 +1,37 @@
+name: Test formula
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install and test trellis from this commit
+        run: |
+          set -euo pipefail
+          if [ ! -f Formula/trellis.rb ]; then
+            echo "::error::Formula/trellis.rb is missing; nothing to test."
+            exit 1
+          fi
+          if [ "$RUNNER_OS" = Linux ]; then
+            eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+          fi
+          tap="$(brew --repository)/Library/Taps/gamussa/homebrew-trellis"
+          mkdir -p "$(dirname "$tap")"
+          ln -s "$GITHUB_WORKSPACE" "$tap"
+          brew install gamussa/trellis/trellis
+          brew test gamussa/trellis/trellis
+          trellis --version
+          ls "$(brew --prefix)/share/trellis"
