@@ -2,28 +2,28 @@
 class Trellis < Formula
   desc "Terminal board for beans projects that starts and follows coding agents in Rex"
   homepage "https://github.com/gAmUssA/trellis"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gAmUssA/trellis/releases/download/v0.1.1/trellis-v0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "f9995e52a578ed5c70f6d281f3165e2bc9e4682a01b7053b6bab6dd21662da45"
+      url "https://github.com/gAmUssA/trellis/releases/download/v0.2.0/trellis-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "a60f885e35729b497b8fed637303fdcdedd72da22d3229d64ce2ad5d8fcfce7c"
     end
     on_intel do
-      url "https://github.com/gAmUssA/trellis/releases/download/v0.1.1/trellis-v0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "7fcd9085e70cc6042f073bd7ed6ebbba0df6aad17b82e69150b8be7dc792a560"
+      url "https://github.com/gAmUssA/trellis/releases/download/v0.2.0/trellis-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "19e1fc427312d51cd8b1b4163d8ff00793103eb856b81e6d3c0b60ab781663ab"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gAmUssA/trellis/releases/download/v0.1.1/trellis-v0.1.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "09d60b2b74dbbfc49350f9451206cbc914aa76e646b00163de7bb9e142809aca"
+      url "https://github.com/gAmUssA/trellis/releases/download/v0.2.0/trellis-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "11d2401c76c3b60f4e5693b601600f0f0b0e6cdb27b84d6321fe29d4103acca5"
     end
     on_intel do
-      url "https://github.com/gAmUssA/trellis/releases/download/v0.1.1/trellis-v0.1.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "442616aa6600a6a000418e082ec583780426f82804ccfe80c45644dbe482b09b"
+      url "https://github.com/gAmUssA/trellis/releases/download/v0.2.0/trellis-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0c79ba0043fd8da13518a690c25abcc5ce9e4bb5884a73fbd022973a899eddbd"
     end
   end
 
